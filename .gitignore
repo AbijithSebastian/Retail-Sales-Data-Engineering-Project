@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installed packages
+*.egg
+*.whl
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Output and temporary files
+Output/
+*.tmp
+*.temp
+
+# Notebook output cells
+.ipynb_checkpoints
+
+# Sensitive or generated files
+*.key
+*.pem
+*.env
+
+# Retain project data and docs
+!Dataset/
+!Documentation/
+!PowerBI/
